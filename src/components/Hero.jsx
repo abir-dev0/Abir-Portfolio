@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Download, Mail, ArrowRight, MessageSquare } from 'lucide-react';
+import { Mail, ArrowRight, MessageSquare } from 'lucide-react';
 import { FaGithub, FaLinkedin } from 'react-icons/fa';
 import { SiFiverr } from 'react-icons/si';
 import { TypeAnimation } from 'react-type-animation';

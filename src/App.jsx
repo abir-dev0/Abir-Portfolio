@@ -12,7 +12,6 @@ import SpaceBackground from './components/SpaceBackground';
 import ProjectDetail from './pages/ProjectDetail';
 import CertificationsPage from './pages/CertificationsPage';
 import PrivacyPolicy from './pages/PrivacyPolicy';
-import AIAssistant from './components/AIAssistant';
 
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
@@ -50,7 +49,6 @@ function App() {
     <Router>
       <SpaceBackground />
       <Navbar />
-      <AIAssistant />
       <main>
         <Routes>
           <Route path="/" element={<Home />} />

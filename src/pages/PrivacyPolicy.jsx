@@ -12,12 +12,12 @@ const PrivacyPolicy = () => {
     {
       icon: <Eye size={20} className="accent-color" style={{ color: 'var(--accent-color)' }} />,
       title: "1. Information We Collect",
-      content: "We only collect information that you voluntarily provide to us. This includes details submitted through the contact form (such as your name, email address, and message contents) and any interaction logs with the AI Assistant. Interaction logs with the AI Assistant are processed during your session to provide real-time responses and are not stored permanently or associated with persistent user profiles."
+      content: "We only collect information that you voluntarily provide to us. This includes details submitted through the contact form (such as your name, email address, and message contents). We do not collect personal browsing data or associate requests with persistent user profiles."
     },
     {
       icon: <Shield size={20} className="accent-color" style={{ color: 'var(--accent-color)' }} />,
       title: "2. How We Use Your Information",
-      content: "The information collected is used solely to respond to your direct inquiries, improve the interactive features of the website (such as the AI Assistant), and ensure the security and correct operation of our services. We do not sell, rent, or trade your personal information with third parties."
+      content: "The information collected is used solely to respond to your direct inquiries, improve website features, and ensure the security and correct operation of our services. We do not sell, rent, or trade your personal information with third parties."
     },
     {
       icon: <Lock size={20} className="accent-color" style={{ color: 'var(--accent-color)' }} />,
@@ -27,7 +27,7 @@ const PrivacyPolicy = () => {
     {
       icon: <Trash2 size={20} className="accent-color" style={{ color: 'var(--accent-color)' }} />,
       title: "4. Data Deletion Requests",
-      content: "In compliance with general data protection regulations (such as GDPR) and Meta Developer Policies, we provide users with the right to request the deletion of any personal data we may hold. If you wish to request the deletion of your conversation history, contact submissions, or any other data associated with your visits, please send an email to the contact address listed below. We will process your request within 30 days."
+      content: "In compliance with general data protection regulations (such as GDPR) and Meta Developer Policies, we provide users with the right to request the deletion of any personal data we may hold. If you wish to request the deletion of your contact submissions or any other data associated with your visits, please send an email to the contact address listed below. We will process your request within 30 days."
     },
     {
       icon: <Mail size={20} className="accent-color" style={{ color: 'var(--accent-color)' }} />,

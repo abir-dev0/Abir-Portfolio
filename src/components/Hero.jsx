@@ -85,6 +85,9 @@ const Hero = () => {
               <a href="https://www.linkedin.com/in/abirhachlafi/" target="_blank" rel="noopener noreferrer" className="social-icon" title="LinkedIn">
                 <FaLinkedin size={22} />
               </a>
+              <a href="https://github.com/abir-dev0" target="_blank" rel="noopener noreferrer" className="social-icon" title="GitHub">
+                <FaGithub size={22} />
+              </a>
             </div>
           </motion.div>
         </motion.div>

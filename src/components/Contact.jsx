@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Mail, User, MessageSquare, Send, ArrowRight } from 'lucide-react';
-import { FaLinkedin } from 'react-icons/fa';
+import { FaLinkedin, FaGithub } from 'react-icons/fa';
 import { SiFiverr } from 'react-icons/si';
 
 const Contact = () => {
@@ -137,6 +137,9 @@ const Contact = () => {
               </a>
               <a href="https://www.linkedin.com/in/abirhachlafi/" target="_blank" rel="noopener noreferrer" className="social-circle" title="LinkedIn">
                 <FaLinkedin size={24} />
+              </a>
+              <a href="https://github.com/abir-dev0" target="_blank" rel="noopener noreferrer" className="social-circle" title="GitHub">
+                <FaGithub size={24} />
               </a>
             </motion.div>
           </div>
